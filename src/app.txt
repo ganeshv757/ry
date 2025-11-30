@@ -1,0 +1,34 @@
+// import React, { useEffect } from 'react'
+// import { useState } from 'react';
+import Data from "./Data";
+
+const App = () => {
+
+//   let[Data,setData]=useState([])
+
+
+// useEffect(()=>{
+// let fetchData= async()=>{
+//   let data= await fetch("https://jsonplaceholder.typicode.com/users")
+//   let json= await data.json()
+//   setData(json)
+// }
+// fetchData()
+// },[])
+
+
+
+  return (
+    // <div>
+    //   users:
+    //   <ul>
+    //     {Data.map((e)=><li key={e.id}>{e.name}</li>)}
+    //   </ul>
+    // </div>
+    <>
+    <Data/>
+    </>
+  )
+}
+
+export default App
